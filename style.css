@@ -3,3 +3,5 @@
 @media(max-width:850px){.hero .wrap{padding:45px 0 280px}.night{height:365px;width:100%;object-position:65% 58%;mask-image:linear-gradient(transparent,black 25%)}.grid{display:block}.console{margin-top:32px}.kit{display:block}.kit a{margin-top:20px}nav{gap:16px}.section{padding:48px 0}.hero .row{flex-wrap:wrap}.hero p{font-size:1.1rem}}
 @media(max-width:600px){nav a:first-child{display:none}header{height:76px}nav,.outline{font-size:.86rem}.outline{padding:8px}.logo{font-size:1.2rem;gap:6px}.logo img{width:28px}.hero .row{gap:12px}.hero .wrap{padding-top:32px;padding-bottom:248px}.night{height:298px;object-position:78% center}.panel,.kit{padding:20px}.bar{font-size:.78rem;padding:13px}.wrap{width:90%}.over,small{font-size:.77rem}h1{font-size:clamp(2.65rem,11vw,3.6rem)}pre{font-size:.82rem}nav{gap:10px}.btn{padding:14px 16px}.facts{gap:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.drill h1{font-size:clamp(2.1rem,4vw,3.8rem);overflow-wrap:anywhere}.grid>*{min-width:0}#notice{overflow-wrap:anywhere;color:var(--mint)}.hero p a{color:var(--mint);text-decoration:underline}.read{overflow-wrap:anywhere}

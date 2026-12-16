@@ -4,7 +4,11 @@
 
 A report worker can read files but cannot create new ones. The volume has 38 GB free. Make three decisions, see their consequences and compare your recovery criteria with the debrief. The simulation makes no system changes.
 
-## Run it with a team
+- [Kubernetes · Pods are Running. Why does the ingress return 503?](https://zaouldyeck-dev.github.io/on-call-drills/kubernetes-503.html?utm_source=github)
+
+- [PostgreSQL · Low CPU. No connections left.](https://zaouldyeck-dev.github.io/on-call-drills/postgres-connections.html?utm_source=github)
+
+## Run the Linux drill with a team
 
 1. Pick a lead and a scribe. Share only the first page of the PDF.
 2. Ask for two plausible causes and one check that would distinguish them. Record the decision.

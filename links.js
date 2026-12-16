@@ -11,3 +11,10 @@ function tag(){
 }
 tag();const stage=document.getElementById('stage');if(stage)new MutationObserver(tag).observe(stage,{childList:true});
 })();
+
+const shareButton=document.getElementById('share');
+if(shareButton)shareButton.onclick=async()=>{
+ const url=document.querySelector('link[rel=canonical]').href+'#drill';
+ try{await navigator.clipboard.writeText(url);document.getElementById('notice').textContent=' Link copied'}
+ catch{document.getElementById('notice').textContent=' '+url}
+};
