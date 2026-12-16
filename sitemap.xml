@@ -1,1 +1,8 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://zaouldyeck-dev.github.io/on-call-drills/</loc></url><url><loc>https://zaouldyeck-dev.github.io/on-call-drills/inodes.html</loc></url><url><loc>https://zaouldyeck-dev.github.io/on-call-drills/io-pressure.html</loc></url><url><loc>https://zaouldyeck-dev.github.io/on-call-drills/kubernetes-503.html</loc></url><url><loc>https://zaouldyeck-dev.github.io/on-call-drills/postgres-connections.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://zaouldyeck-dev.github.io/on-call-drills/</loc></url>
+  <url><loc>https://zaouldyeck-dev.github.io/on-call-drills/inodes.html</loc></url>
+  <url><loc>https://zaouldyeck-dev.github.io/on-call-drills/io-pressure.html</loc></url>
+  <url><loc>https://zaouldyeck-dev.github.io/on-call-drills/kubernetes-503.html</loc></url>
+  <url><loc>https://zaouldyeck-dev.github.io/on-call-drills/postgres-connections.html</loc></url>
+</urlset>
